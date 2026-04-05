@@ -1,0 +1,40 @@
+:root {
+  /* Backgrounds */
+  --bg-deep:        #0a0a1a;
+  --bg-card:        rgba(255, 255, 255, 0.06);
+  --bg-card-border: rgba(255, 255, 255, 0.12);
+
+  /* Orbe / Accent chaud */
+  --orb-top:        #ff8c42;
+  --orb-mid:        #e8405a;
+  --orb-bottom:     #c2185b;
+
+  /* Accent froid (ciel) */
+  --sky-top:        #1a1a4e;
+  --sky-mid:        #2d1b6e;
+  --sky-bottom:     #6a1b9a;
+
+  /* Texte */
+  --text-primary:   #ffffff;
+  --text-secondary: rgba(255, 255, 255, 0.65);
+
+  /* CTA */
+  --cta-bg:         #ffffff;
+  --cta-text:       #0a0a1a;
+  --cta-hover-bg:   linear-gradient(135deg, #ff8c42, #c2185b);
+
+  /* Accents par spécialité */
+  --accent-orange:  #ff8c42;
+  --accent-rose:    #e8405a;
+  --accent-violet:  #9c27b0;
+
+  /* Radius */
+  --radius-card:    16px;
+  --radius-btn:     8px;
+
+  /* Spacing */
+  --section-py:     100px;
+
+  /* Transitions */
+  --transition:     0.3s ease;
+}
